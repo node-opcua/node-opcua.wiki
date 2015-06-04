@@ -1,9 +1,9 @@
 |   	|   	|
 |---	|---	|
-|Address Space Model   	|   |
+|**Address Space Model**   	|   |
 | - Address Space Base   	|   |
 | - Address Space WriteMask 	|   |
-|Attribute Service   	|   	| 
+|**Attribute Service**   	|   	| 
 | - Attribute Read|   	| 
 | - Attribute Write Index|   	| 
 | - Attribute Write StatusCode & TimeStamp |   	| 
@@ -12,7 +12,7 @@
 | - Attribute Write Values |   	| 
 | - Attribute Write Complex|   	| 
 |Auditing|   	| 
-|Subscription Services|   	| 
+|**Subscription Services**|   	| 
 | - Subscription Basic|   	:white_check_mark:| 
 | - Subscription Minimum 1|   	| 
 | - Subscription Minimum 02|   	| 
@@ -21,4 +21,5 @@
 | - Subscription Pub min 02|   	| 
 | - Subscription Pub min 05|   	| 
 | - Subscription Pub min 10|   	| 
-
+| - Subscription Transfer | |
+| **View Services**||
