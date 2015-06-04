@@ -37,5 +37,15 @@
 
 |||
 |-----|-----|
-|*Security Policy*||
-|- Security Policy None ||
+|**Security Category**||
+|- Security Policy- None ||
+|- Security Policy- Basic128Rsa15||
+|- Security Policy- Basic256 ||
+|**Server Category**||
+|**Transport Category**||
+|- SOAP-HTTP WS-SC UA Binary||
+|- SOAP-HTTP WS-SC UA XML||
+|- SOAP-HTTP WS-SC UA XML UA Binary||
+|- UA-TCP UA-SC Binary||
+
+
