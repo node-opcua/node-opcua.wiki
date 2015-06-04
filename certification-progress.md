@@ -30,3 +30,12 @@
 | - View Minimum Continuation points 50 | :baby_bottle: |
 | - View RegisterNodes | :white_check_mark: |
 | - View TranslateBrowsePath| :white_check_mark: :warning: (13)|
+
+
+
+## Profiles
+
+|||
+|-----|-----|
+|*Security Policy*||
+|- Security Policy None ||
