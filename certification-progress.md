@@ -13,7 +13,7 @@
 | - Attribute Write Complex|   	| 
 |Auditing|   	| 
 |Subscription Services|   	| 
-| - Subscription Basic|   	| 
+| - Subscription Basic|   	:white_check_mark:| 
 | - Subscription Minimum 1|   	| 
 | - Subscription Minimum 02|   	| 
 | - Subscription Minimum 05|   	| 
