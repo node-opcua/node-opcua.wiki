@@ -23,10 +23,10 @@
 | - Subscription Pub min 10|   	| 
 | - Subscription Transfer | |
 | **View Services**||
-| - View Basic| :warning: (15,18,27)|
-| - View Minimum Continuation points 01 ||
-| - View Minimum Continuation points 05 ||
-| - View Minimum Continuation points 10 ||
-| - View Minimum Continuation points 50 ||
-| - View RegisterNodes ||
-| - View TranslateBrowsePath||
+| - View Basic| :white_check_mark: :warning: (15,18,27)|
+| - View Minimum Continuation points 01 | :white_check_mark: :warning: (12,15)|
+| - View Minimum Continuation points 05 | :white_check_mark: |
+| - View Minimum Continuation points 10 | :baby_bottle:  |
+| - View Minimum Continuation points 50 | :baby_bottle: |
+| - View RegisterNodes | :white_check_mark: |
+| - View TranslateBrowsePath| :white_check_mark: :warning: (13)|
