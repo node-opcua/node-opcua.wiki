@@ -23,3 +23,10 @@
 | - Subscription Pub min 10|   	| 
 | - Subscription Transfer | |
 | **View Services**||
+| - View Basic| :warning: (15,18,27)|
+| - View Minimum Continuation points 01 ||
+| - View Minimum Continuation points 05 ||
+| - View Minimum Continuation points 10 ||
+| - View Minimum Continuation points 50 ||
+| - View RegisterNodes ||
+| - View TranslateBrowsePath||
