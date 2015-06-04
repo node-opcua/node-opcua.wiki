@@ -45,7 +45,6 @@
 |- Micro Embedded Device Server||
 |- Nano Embedded Device Server||
 |- Standard UA Server||
-
 |**Transport Category**||
 |- SOAP-HTTP WS-SC UA Binary||
 |- SOAP-HTTP WS-SC UA XML||
