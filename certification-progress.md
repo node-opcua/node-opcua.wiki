@@ -42,6 +42,10 @@
 |- Security Policy- Basic128Rsa15||
 |- Security Policy- Basic256 ||
 |**Server Category**||
+|- Micro Embedded Device Server||
+|- Nano Embedded Device Server||
+|- Standard UA Server||
+
 |**Transport Category**||
 |- SOAP-HTTP WS-SC UA Binary||
 |- SOAP-HTTP WS-SC UA XML||
