@@ -9,4 +9,14 @@
 | - Attribute Read Complex |   	| 
 | - Attribute Write Values |   	| 
 | - Attribute Write Complex|   	| 
-|Auditing|   	|   	|   	|  
+|Auditing|   	| 
+|Subscription Services|   	| 
+| - Subscription Basic|   	| 
+| - Subscription Minimum 1|   	| 
+| - Subscription Minimum 02|   	| 
+| - Subscription Minimum 05|   	| 
+| - Subscription Minimum 10|   	| 
+| - Subscription Pub min 02|   	| 
+| - Subscription Pub min 05|   	| 
+| - Subscription Pub min 10|   	| 
+
