@@ -1,6 +1,8 @@
 |   	|   	|
 |---	|---	|
-|Address Space Model   	|  :OK: |
+|Address Space Model   	|   |
+| - Address Space Base   	|   |
+| - Address Space WriteMask 	|   |
 |Attribute Service   	|   	| 
 | - Attribute Read|   	| 
 | - Attribute Write Index|   	| 
