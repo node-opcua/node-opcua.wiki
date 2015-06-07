@@ -4,9 +4,9 @@
 | - Address Space Base   	| :white_check_mark:  |
 | - Address Space WriteMask 	|   |
 |**Attribute Service**   	|   	| 
-| - Attribute Read|   	| 
-| - Attribute Write Index|   	| 
-| - Attribute Write StatusCode & TimeStamp |   	| 
+| - Attribute Read| :white_check_mark:    	| 
+| - Attribute Write Index| :white_check_mark:    	| 
+| - Attribute Write StatusCode & TimeStamp |  :small_red_triangle:  	| 
 | - Attribute Alternate Encoding |   	| 
 | - Attribute Read Complex |   	| 
 | - Attribute Write Values |   	| 
@@ -50,5 +50,4 @@
 |- SOAP-HTTP WS-SC UA XML||
 |- SOAP-HTTP WS-SC UA XML UA Binary||
 |- UA-TCP UA-SC Binary||
-
 
