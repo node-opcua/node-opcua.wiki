@@ -13,12 +13,21 @@
 | - Attribute Write Values | :white_check_mark: ( skipped : 004)	| 
 | - Attribute Write Complex|   	| 
 |Auditing|   	| 
-|**Monitoring Item Services** | |
+|**Monitoring Item Services** | :construction:  |
 | - Monitoring Basic          | :white_check_mark: |
 | - Monitoring Items 2        | :white_check_mark: |
 | - Monitoring QueueSize_1    | :white_check_mark: |
-| - Monitoring Value Change   | :white_check_mark: |
-|**Subscription Services**|   	| 
+| - Monitoring Value Change   | :construction: :red_circle: : (014 015 033 034)  |
+|** Node Management Service **| not implemented |
+|** Protocol and Enconding **| |
+| - Protocol Configuration| |
+| - Protocol Soap Binary WS Security| N/A |
+| - Protocol TCP Binary UA Security| :white_check_mark: |
+| - Protocol Soap Xml WS Security| N/A |
+|** Session Services **| |
+| - Session General Service Behaviour |:white_check_mark: |
+| - Session Base |:white_check_mark: :warning (007 Err-003)|
+|**Subscription Services**|  :construction:  	| 
 | - Subscription Basic|   	:white_check_mark:| 
 | - Subscription Minimum 1|   	| 
 | - Subscription Minimum 02|   	| 
