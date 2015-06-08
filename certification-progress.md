@@ -2,7 +2,8 @@
 |---	|---	|
 |**Address Space Model**   	|   |
 | - Address Space Base   	| :white_check_mark:  |
-| - Address Space WriteMask 	|   |
+| - Address Space WriteMask 	| :white_check_mark:  |
+| - Address Space UserWriteMask 	|  :white_check_mark: skipped : 004 Err-002 Err-004 |
 |**Attribute Service**   	|   	| 
 | - Attribute Read| :white_check_mark:    	| 
 | - Attribute Write Index| :white_check_mark:    	| 
