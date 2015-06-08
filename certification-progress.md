@@ -20,7 +20,6 @@
 | - Monitoring Value Change   | :construction: :red_circle: : (014 015 033 034)  |
 | **Node Management Service** | not implemented |
 | **Protocol and Enconding**  | |
-
 | **Redundancy** | N/A |
 | **Security** | |
 |  - Security None  | |
