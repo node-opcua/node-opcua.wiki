@@ -38,16 +38,15 @@
 |||
 |-----|-----|
 |**Security Category**||
-|- Security Policy- None ||
-|- Security Policy- Basic128Rsa15||
-|- Security Policy- Basic256 ||
+|- Security Policy- None | :white_check_mark: |
+|- Security Policy- Basic128Rsa15| :construction:  |
+|- Security Policy- Basic256 | :construction: |
 |**Server Category**||
-|- Micro Embedded Device Server||
-|- Nano Embedded Device Server||
+|- Micro Embedded Device Server| :construction: |
+|- Nano Embedded Device Server| :white_check_mark: |
 |- Standard UA Server||
 |**Transport Category**||
 |- SOAP-HTTP WS-SC UA Binary||
 |- SOAP-HTTP WS-SC UA XML||
 |- SOAP-HTTP WS-SC UA XML UA Binary||
 |- UA-TCP UA-SC Binary||
-
