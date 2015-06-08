@@ -26,7 +26,7 @@
 |  - Security None  | |
 |  - Security User Name Password  | |
 |  - Security Use X509  | |
-|  - Security Certificate Validation  | :construction:  005 009 010 033 |
+|  - Security Certificate Validation  | :construction:  :red_circle: 005, 009, 010, 033  |
 |  - Security Certificate Administration  ||
 |  - Security None CreateSession ActiveSession  ||
 |  - Security Basic128Rsa15  | :white_check_mark: |
@@ -48,8 +48,6 @@
 | - Subscription Pub min 05|   	| 
 | - Subscription Pub min 10|   	| 
 | - Subscription Transfer | |
-
-:red_circle: 005, 009, 010, 033 
 | **View Services**||
 | - View Basic| :white_check_mark: :warning: (15,18,27)|
 | - View Minimum Continuation points 01 | :white_check_mark: :warning: (12,15)|
