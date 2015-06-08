@@ -20,6 +20,17 @@
 | - Monitoring Value Change   | :construction: :red_circle: : (014 015 033 034)  |
 | **Node Management Service** | not implemented |
 | **Protocol and Enconding**  | |
+
+| **Redundancy** | N/A |
+| **Security** | |
+|  - Security None  | |
+|  - Security User Name Password  | |
+|  - Security Use X509  | |
+|  - Security Certificate Validation  | :construction:  005 009 010 033 |
+|  - Security Certificate Administration  ||
+|  - Security None CreateSession ActiveSession  ||
+|  - Security Basic128Rsa15  | :white_check_mark: |
+|  - Security Basic256  | :white_check_mark:  |
 | - Protocol Configuration    | |
 | - Protocol Soap Binary WS Security| N/A |
 | - Protocol TCP Binary UA Security| :white_check_mark: |
@@ -29,14 +40,16 @@
 | - Session Base |:white_check_mark: :warning (007 Err-003)|
 |**Subscription Services**|  :construction:  	| 
 | - Subscription Basic|   	:white_check_mark:| 
-| - Subscription Minimum 1|   	| 
+| - Subscription Minimum 1|  :white_check_mark: 	| 
 | - Subscription Minimum 02|   	| 
 | - Subscription Minimum 05|   	| 
 | - Subscription Minimum 10|   	| 
-| - Subscription Pub min 02|   	| 
+| - Subscription Pub min 02| :white_check_mark:  	| 
 | - Subscription Pub min 05|   	| 
 | - Subscription Pub min 10|   	| 
 | - Subscription Transfer | |
+
+:red_circle: 005, 009, 010, 033 
 | **View Services**||
 | - View Basic| :white_check_mark: :warning: (15,18,27)|
 | - View Minimum Continuation points 01 | :white_check_mark: :warning: (12,15)|
@@ -52,16 +65,16 @@
 
 |||
 |-----|-----|
-|**Security Category**||
+| **Security Category** | |
 |- Security Policy- None | :white_check_mark: |
-|- Security Policy- Basic128Rsa15| :construction:  |
+|- Security Policy- Basic128Rsa15| :construction:   |
 |- Security Policy- Basic256 | :construction: |
 |**Server Category**||
 |- Micro Embedded Device Server| :construction: |
 |- Nano Embedded Device Server| :white_check_mark: |
 |- Standard UA Server||
-|**Transport Category**||
-|- SOAP-HTTP WS-SC UA Binary||
-|- SOAP-HTTP WS-SC UA XML||
-|- SOAP-HTTP WS-SC UA XML UA Binary||
-|- UA-TCP UA-SC Binary||
+| **Transport Category** | N/A |
+|- SOAP-HTTP WS-SC UA Binary|N/A |
+|- SOAP-HTTP WS-SC UA XML| N/A |
+|- SOAP-HTTP WS-SC UA XML UA Binary| N/A |
+|- UA-TCP UA-SC Binary| :white_check_mark:|
