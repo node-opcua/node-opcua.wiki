@@ -13,6 +13,11 @@
 | - Attribute Write Values | :white_check_mark: ( skipped : 004)	| 
 | - Attribute Write Complex|   	| 
 |Auditing|   	| 
+|**Monitoring Item Services** | |
+| - Monitoring Basic          | :white_check_mark: |
+| - Monitoring Items 2        | :white_check_mark: |
+| - Monitoring QueueSize_1    | :white_check_mark: |
+| - Monitoring Value Change   | :white_check_mark: |
 |**Subscription Services**|   	| 
 | - Subscription Basic|   	:white_check_mark:| 
 | - Subscription Minimum 1|   	| 
