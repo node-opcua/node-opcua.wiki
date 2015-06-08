@@ -10,7 +10,7 @@
 | - Attribute Write StatusCode & TimeStamp |  :small_red_triangle:  	| 
 | - Attribute Alternate Encoding |   	| 
 | - Attribute Read Complex |   	| 
-| - Attribute Write Values |   	| 
+| - Attribute Write Values | :white_check_mark: ( skipped : 004)	| 
 | - Attribute Write Complex|   	| 
 |Auditing|   	| 
 |**Subscription Services**|   	| 
