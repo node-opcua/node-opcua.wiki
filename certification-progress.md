@@ -13,6 +13,17 @@
 | - Attribute Write Values | :white_check_mark: ( skipped : 004)	| 
 | - Attribute Write Complex|   	| 
 |Auditing|   	| 
+|Base Information | :white_check_mark:|
+| **Data Access** | |
+| - Data Access AnalogItemType  | :white_check_mark: :construction:  (006,018,019,Err-002,Err-003)|
+| - Data Access DataItem | :white_check_mark: |
+| - Data Access MultiState | :construction:  |
+| - Data Access PercentDeadBand | :construction:  |
+| - Data Access Semantic Changes| :construction:  |
+| - Data Access TwoState | :construction:  |
+| - Data Access ArrayItemType| :baby_bottle:   |
+| - Data Access ComplexNumber| :baby_bottle:   |
+| - Data Access DoubleComplexNumber| :baby_bottle:   |
 |**Monitoring Item Services** | :construction:  |
 | - Monitoring Basic          | :white_check_mark: |
 | - Monitoring Items 2        | :white_check_mark: |
