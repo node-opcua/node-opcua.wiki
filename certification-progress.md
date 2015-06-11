@@ -15,7 +15,7 @@
 |Auditing|   	| 
 |Base Information | :white_check_mark:|
 | **Data Access** | |
-| - Data Access AnalogItemType  | :white_check_mark: :construction:  (006,018,019,Err-002,Err-003)|
+| - Data Access AnalogItemType  | :white_check_mark: :construction:  (:red_circle: 006,018,019,Err-002,Err-003)|
 | - Data Access DataItem | :white_check_mark: |
 | - Data Access MultiState | :construction:  |
 | - Data Access PercentDeadBand | :construction:  |
@@ -28,15 +28,19 @@
 | - Monitor Basic          | :white_check_mark: |
 | - Monitor Items 2        | :white_check_mark: |
 | - Monitor Items 10       | :white_check_mark: |
-| - Monitor Items 100       | :construction: (002) |
+| - Monitor Items 100       | :construction: (:red_circle: 002) |
 | - Monitor Items 500       | :white_check_mark: |
 | - Monitor Items 5000       | :white_check_mark: |
 | - Monitor QueueSize_1    | :white_check_mark: |
 | - Monitor QueueSize_02    | :white_check_mark: |
-| - Monitor QueueSize_05    | :construction: (006 007) |
-| - Monitor QueueSize_10    |  :construction: (004 005) |
+| - Monitor QueueSize_05    | :construction: (:red_circle: 006 007) |
+| - Monitor QueueSize_10    |  :construction: (:red_circle: 004 005) |
 | - Monitor QueueSize_ServerMax    |:baby_bottle: |
-| - Monitor Value Change   | :construction: :red_circle: : (014 015 033 034)  |
+| - Monitor Value Change   | :construction: :red_circle: : (:red_circle: 014 015 033 034)  |
+| - Monitor Complex Event Filter   |:baby_bottle: |
+| - Monitor Item Deadband Filter   |:construction: (006 007) |
+| - Monitor Triggering   |:construction:  |
+| - Monitor Event |:construction:  |
 | **Node Management Service** | not implemented |
 | **Protocol and Enconding**  | |
 | **Redundancy** | N/A |
@@ -55,7 +59,7 @@
 | - Protocol Soap Xml WS Security| N/A |
 | **Session Services**| |
 | - Session General Service Behaviour |:white_check_mark: |
-| - Session Base |:white_check_mark: :warning (007 Err-003)|
+| - Session Base |:white_check_mark: :warning (:red_circle: 007 Err-003)|
 |**Subscription Services**|  :construction:  	| 
 | - Subscription Basic|   	:white_check_mark:| 
 | - Subscription Minimum 1|  :white_check_mark: 	| 
