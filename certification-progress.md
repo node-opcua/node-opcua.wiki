@@ -25,10 +25,18 @@
 | - Data Access ComplexNumber| :baby_bottle:   |
 | - Data Access DoubleComplexNumber| :baby_bottle:   |
 |**Monitoring Item Services** | :construction:  |
-| - Monitoring Basic          | :white_check_mark: |
-| - Monitoring Items 2        | :white_check_mark: |
-| - Monitoring QueueSize_1    | :white_check_mark: |
-| - Monitoring Value Change   | :construction: :red_circle: : (014 015 033 034)  |
+| - Monitor Basic          | :white_check_mark: |
+| - Monitor Items 2        | :white_check_mark: |
+| - Monitor Items 10       | :white_check_mark: |
+| - Monitor Items 100       | :construction: (002) |
+| - Monitor Items 500       | :white_check_mark: |
+| - Monitor Items 5000       | :white_check_mark: |
+| - Monitor QueueSize_1    | :white_check_mark: |
+| - Monitor QueueSize_02    | :white_check_mark: |
+| - Monitor QueueSize_05    | :construction: (006 007) |
+| - Monitor QueueSize_10    |  :construction: (004 005) |
+| - Monitor QueueSize_ServerMax    |:baby_bottle: |
+| - Monitor Value Change   | :construction: :red_circle: : (014 015 033 034)  |
 | **Node Management Service** | not implemented |
 | **Protocol and Enconding**  | |
 | **Redundancy** | N/A |
