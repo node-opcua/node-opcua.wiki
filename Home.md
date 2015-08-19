@@ -3,6 +3,7 @@ Welcome to the node-opcua wiki!
 
 [[certification progress]]
 
+[[publicly available OPCUA servers]]
 
 applications using node-opcua
 -----------------------------
