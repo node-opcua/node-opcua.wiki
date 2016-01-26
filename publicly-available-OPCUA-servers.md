@@ -2,7 +2,7 @@
 |-----|---------|
 | opc.tcp://opcserver.mAutomation.net:4841   | [mFactor Engineering](http://www.mfactorengineering.com/support/UAserver/) |
 | opc.tcp://commsvr.com:51234/UA/CAS_UA_Server |[CommServer](http://www.commsvr.com/OPC-Help/Index.aspx?topic=html/2d5937cb-8f0a-464b-8169-c21baa17a6d4.htm) |
-| opc.tcp://uademo.prosysopc.com:53530/OPCUA/ | proxys|
+| opc.tcp://uademo.prosysopc.com:53530/OPCUA/ | prosys OPC|
 | opc.tcp://opcua.demo-this.com:51210/UA/SampleServer | [opclabs](http://www.opclabs.com/resources/product-information/articles/1094-public-demo-opc-xml-da-server-2) |
 | opc.tcp://opcua.demo-this.com:51211/UA/SampleServer | [opclabs](http://www.opclabs.com/resources/product-information/articles/1094-public-demo-opc-xml-da-server-2) |
 | opc.tcp://opcua.demo-this.com:51212/UA/SampleServer | [opclabs](http://www.opclabs.com/resources/product-information/articles/1094-public-demo-opc-xml-da-server-2) |
