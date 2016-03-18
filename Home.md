@@ -1,5 +1,6 @@
 Welcome to the node-opcua wiki!
 
+[[installing node-opcua server on raspberry]]
 
 [[certification progress]]
 
