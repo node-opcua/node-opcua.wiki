@@ -7,3 +7,4 @@
 | opc.tcp://opcua.demo-this.com:51211/UA/SampleServer | [opclabs](http://www.opclabs.com/resources/product-information/articles/1094-public-demo-opc-xml-da-server-2) |
 | opc.tcp://opcua.demo-this.com:51212/UA/SampleServer | [opclabs](http://www.opclabs.com/resources/product-information/articles/1094-public-demo-opc-xml-da-server-2) |
 | opc.tcp://demo.ascolab.com:4841  |  ? |
+| opc.tcp://alamscada.dynu.com:4096 | opcuauser opcuauser |
