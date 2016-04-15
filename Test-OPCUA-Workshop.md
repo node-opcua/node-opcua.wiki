@@ -54,6 +54,8 @@
 
 testcases that the product does not support.
 
+ :white_circle: supported
+ :no_entry:   not supported
 
 | c | **▲ Unsupported Unified Architecture testcases**   |
 |---|----------------------------------------------------|
@@ -62,7 +64,7 @@ testcases that the product does not support.
 | :white_circle:|CreateSession() over a secure channel with UA TCP and SecurityPolicy=Basic128Rsa15|
 | :white_circle:|ActivateSession() with user identity = username/password|
 | :white_circle:|ActivateSession() with user identity = anonymous|
-| :white_circle:||ActivateSession - change user in an existing session.|
+| :white_circle:|ActivateSession - change user in an existing session.|
 | :white_circle:|Use CloseSession() to end session. If possible, verify that the following service calls to the session are rejected.|
 | :white_circle:|Create and use multiple sessions.|
 | :white_circle:|CreateSession() with an application instance certificate|
@@ -107,10 +109,10 @@ testcases that the product does not support.
 |:white_circle:|Create subscriptions with varying number of monitored items and different rate settings as supported by the client.| 
 |:white_circle:|Verify that the server provides updates according to the specified publishing rate. Optionally use Write() service to trigger data changes.|
 ||▲ Redundancy|
-|:white_circle:|TransferSubscription() to change ownership of a subscription to another Client.|
+|:no_entry:|TransferSubscription() to change ownership of a subscription to another Client.|
 ||▲ Eventing|
 |:white_circle:|Subscribe to the Server Object's EventNotifier attribute. Specify some basic event fields in the select clause. Verify that events are notified.|
-|:white_circle:|Subscribe with a filter for EventType, Priority etc. Verify that events match the filter criteria.|
+|:no_entry:|Subscribe with a filter for EventType, Priority etc. Verify that events match the filter criteria.|
 |:no_entry:|[obsolete] Publish Service delivers event notifications matching the filter.|
 |:white_circle:|Browse the address space for other nodes that support event subscriptions (other than the Server object). Subscribe to any of these.|
 ||▲ Data Change|
@@ -156,3 +158,5 @@ testcases that the product does not support.
 |:no_entry:|Connect to multiple products in parallel, each with 10 or more items (more is better).|
 |:no_entry:|Client and Servers recover from short network-interruption, i.e. 10-seconds. Session is not closed, Subscriptions continue to send notifications.|
 |:no_entry:|Client and Servers recover from long network-interruption, i.e. 1-minute.|
+
+Note: ▲ Challenge tests cases are supported 0.53
