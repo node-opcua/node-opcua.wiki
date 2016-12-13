@@ -2,6 +2,8 @@ Welcome to the node-opcua wiki!
 
 [[installing node-opcua server on raspberry]]
 
+[[installing node-opcua or node-red on MacOS]]
+
 [[certification progress]]
 
 [[publicly available OPCUA servers]]
