@@ -4,6 +4,9 @@ Welcome to the node-opcua wiki!
 
 [[installing node-opcua or node-red on MacOS]]
 
+[[installing node-opcua on your Android Phone with Termux]]
+
+
 [[certification progress]]
 
 [[publicly available OPCUA servers]]
