@@ -35,17 +35,17 @@
 |Basic128Rsa15                  | :ok: |
 |Basic256                       | :ok: |
 |**▲ Supported A&C Facets**||
-|A&C Simple                 |No|
+|A&C Simple                 |:ok:|
 |Address Space Instances    |No|
 |Enable / Disable           |No|
-|Alarm Type support         |No|
-|Acknowledgement support    |No|
-|Exclusive Alarm Types      |No|
-|Non-Exclusive Alarm Types  |No|
+|Alarm Type support         |:ok:|
+|Acknowledgement support    |:ok:|
+|Exclusive Alarm Types      |:ok:|
+|Non-Exclusive Alarm Types  |:ok:|
 |Support of previous alarm  instances.     |No|
 |Dialog Condition Types     |No|
 |A&E Wrapper Facet          |No|
-|Historical Read raw data   |No|
+|Historical Read raw data   |:ok:|
 |Enhanced Historical support (5 cont.points, serverTimestamp) |No|
 |Read processed data (list supported aggregates)| N/A |
 
