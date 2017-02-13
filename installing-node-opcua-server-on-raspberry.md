@@ -29,6 +29,7 @@ $ sudo apt-get install git
 ```
 $ git clone https://github.com/node-opcua/node-opcua.git
 $ cd node-opcua
+$ npm install
 ```
 
 - start the demo server
