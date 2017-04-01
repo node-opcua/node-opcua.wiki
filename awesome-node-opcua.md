@@ -6,3 +6,4 @@ Awesome projects using node-opcua
 * [node-opcua-logger](https://github.com/coussej/node-opcua-logger) A collector for logging OPCUA data to InfluxDB (and possibly other later). ( by @coussej) 
 * [node-opcua-simple](https://github.com/thfrei/node-opcua-simple) promise wrapper for node-opcua by @thfrei
 * [mqtt2opcua](https://github.com/nzfarmer1/mqtt2opcua) MQTT to OPCUA protocol converter/gateway by @nzfarmer1
+* [uaQL](https://github.com/gilesbradshaw/uaQL) node-opcua server powered with GraphQL by @gilesbradshaw
