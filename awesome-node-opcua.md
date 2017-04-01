@@ -7,3 +7,4 @@ Awesome projects using node-opcua
 * [node-opcua-simple](https://github.com/thfrei/node-opcua-simple) promise wrapper for node-opcua by @thfrei
 * [mqtt2opcua](https://github.com/nzfarmer1/mqtt2opcua) MQTT to OPCUA protocol converter/gateway by @nzfarmer1
 * [uaQL](https://github.com/gilesbradshaw/uaQL) node-opcua server powered with GraphQL by @gilesbradshaw
+* [opcua-commander](https://github.com/node-opcua/opcua-commander) a interactive opcua client that can be used in a unix/dos terminal
