@@ -10,7 +10,7 @@ $ npm -version
 ```
 - if not, you can install the latest version
 
-See [Here](https://nodejs.org/en/download/package-manager/] for up-to-date details on installing nodejs 
+See [Here](https://nodejs.org/en/download/package-manager/) for up-to-date details on installing nodejs 
 ```
 $ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
