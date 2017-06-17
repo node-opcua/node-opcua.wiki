@@ -8,6 +8,9 @@ Installing a node-opcua server on a Raspberry PI is pretty straightforward:
 $ node --version
 $ npm -version
 ```
+
+**Note** verify that node version is greater than 5.0.0 ( old versions of node 4.x have issue with base64 buffer)
+ 
 - if not, you can install the latest version
 
 See [Here](https://nodejs.org/en/download/package-manager/) for up-to-date details on installing nodejs 
