@@ -32,6 +32,14 @@ $opcua-commander -e opc.tcp://opcua.demo-this.com:51210/UA/SampleServer
 $git clone https://github.com/node-opcua/node-opcua
 $cd node-opcua
 $npm install
+$cd packages/node-opcua-samples
 $node bin/simple_server
 
+```
+
+
+# install NodeOPCUA sample using npm
+```
+$npm install node-opcua-samples -g
+$simple_server
 ```
