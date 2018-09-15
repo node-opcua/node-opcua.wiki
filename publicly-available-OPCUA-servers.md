@@ -16,4 +16,4 @@
 
 OnLine Client:
 
-| [www.uaclient.com](https://www.uaclient.com/]  |
+| [www.uaclient.com](https://www.uaclient.com/)  |
