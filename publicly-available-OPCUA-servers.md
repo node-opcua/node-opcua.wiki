@@ -12,3 +12,8 @@
 | opc.tcp://alamscada.dynu.com:4096 | opcuauser opcuauser |
 | opc.tcp://opcuaserver.com:4840| (demo discovery server | OPCUA Foundation ? |
 | opc.tcp://opcuaserver.com:48010 | demo server- Unified Automation |
+
+
+OnLine Client:
+
+| [www.uaclient.com](https://www.uaclient.com/]  |
