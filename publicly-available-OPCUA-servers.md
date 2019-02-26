@@ -10,6 +10,7 @@
 | opc.tcp://opcuaserver.com:4840| (demo discovery server | OPCUA Foundation ? |
 | opc.tcp://opcuaserver.com:48010 | demo server- Unified Automation |
 | opc.tcp://opcua-demo.factry.io:51210 | [Factry](https://www.factry.io) - [InfluxDB metrics over OPC-UA](https://github.com/factrylabs/influx-opcua-server) |
+| opc.tcp://opc.mtconnect.org:4840 | reference implementation of MTCOnnect over OPCUA |
 
 OnLine Client:
 
