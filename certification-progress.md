@@ -1,4 +1,4 @@
-|   	|   	|
+|   	|   	| 
 |---	|---	|
 |**Address Space Model**   	|   |
 | - Address Space Base   	| :white_check_mark:  |
