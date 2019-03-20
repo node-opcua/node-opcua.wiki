@@ -1,3 +1,5 @@
+# OPC UA Servers
+
 | url | credits |
 |-----|---------|
 | opc.tcp://opcuademo.sterfive.com:26543 | [Sterfive - the node-opcua company](https://www.sterfive.com)|
@@ -12,6 +14,8 @@
 | opc.tcp://opcua-demo.factry.io:51210 | [Factry](https://www.factry.io) - [InfluxDB metrics over OPC-UA](https://github.com/factrylabs/influx-opcua-server) |
 | opc.tcp://opc.mtconnect.org:4840 | reference implementation of MTCOnnect over OPCUA |
 
-OnLine Client:
+# OPC UA Clients
 
+| url | credits |
+|-----|---------|
 | [www.uaclient.com](https://www.uaclient.com/)  |OneWay Automation |
