@@ -1,4 +1,4 @@
-Welcome to the node-opcua wiki!
+# Welcome to the node-opcua wiki!
 
 [[installing node-opcua server on raspberry]]
 
@@ -25,9 +25,10 @@ Welcome to the node-opcua wiki!
     <td class="tg-fefd"><a href="">Android</a></td>
   </tr>
 </table>
+
 [[certification progress]]
 
-[[publicly available OPCUA servers]]
+[Publicly available OPC UA Servers and Clients](https://github.com/node-opcua/node-opcua/wiki/publicly-available-OPC-UA-Servers-and-Clients)
 
 applications using node-opcua
 -----------------------------
