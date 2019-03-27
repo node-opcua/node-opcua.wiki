@@ -10,3 +10,4 @@ Awesome projects using node-opcua
 * [opcua-commander](https://github.com/node-opcua/opcua-commander) a interactive opcua client that can be used in a unix/dos terminal
 * [node-red-contrib-iiot-opcua](https://github.com/biancode/node-red-contrib-iiot-opcua) A Node-RED node toolbox to communicate OPC UA. Uses node-opcua library. (by @biancode)
 * [CoreAAS Object Model](https://github.com/OPCUAUniCT/node-opcua-coreaas) an implementation of the Platform Industrie 4.0 Asset Administration Shell (AAS) metamodel in OPC UA. It defines an open Information Model defining the main parts of the AAS metamodel.
+* [randerzander/opcua-kafka](https://github.com/randerzander/opcua-kafka) Example of an OPCUA compliant server, and an OPCUA compliant client subscribing to the server and publishing tag readings to Kafka 0.8
