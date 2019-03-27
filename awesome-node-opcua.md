@@ -9,4 +9,4 @@ Awesome projects using node-opcua
 * [uaQL](https://github.com/gilesbradshaw/uaQL) node-opcua server powered with GraphQL by @gilesbradshaw
 * [opcua-commander](https://github.com/node-opcua/opcua-commander) a interactive opcua client that can be used in a unix/dos terminal
 * [node-red-contrib-iiot-opcua](https://github.com/biancode/node-red-contrib-iiot-opcua) A Node-RED node toolbox to communicate OPC UA. Uses node-opcua library. (by @biancode)
-* [CoreAAS Object Model](https://github.com/OPCUAUniCT/coreAAS) an implementation of the Platform Industrie 4.0 Asset Administration Shell (AAS) metamodel in OPC UA. It defines an open Information Model defining the main parts of the AAS metamodel.
+* [CoreAAS Object Model](https://github.com/OPCUAUniCT/node-opcua-coreaas) an implementation of the Platform Industrie 4.0 Asset Administration Shell (AAS) metamodel in OPC UA. It defines an open Information Model defining the main parts of the AAS metamodel.
