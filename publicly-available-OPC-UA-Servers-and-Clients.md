@@ -13,6 +13,7 @@
 | opc.tcp://opcuaserver.com:48010 | demo server- Unified Automation |
 | opc.tcp://opcua-demo.factry.io:51210 | [Factry](https://www.factry.io) - [InfluxDB metrics over OPC-UA](https://github.com/factrylabs/influx-opcua-server) |
 | opc.tcp://opc.mtconnect.org:4840 | reference implementation of MTCOnnect over OPCUA |
+| opc.tcp://opcuaserver.com:48484 | Provides current weather data for locations over the world. https://github.com/onewayautomation/aqw-opcua-server |
 
 # OPC UA Clients
 
