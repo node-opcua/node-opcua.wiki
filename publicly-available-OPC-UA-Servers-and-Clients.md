@@ -19,4 +19,4 @@
 
 | url | credits |
 |-----|---------|
-| [www.uaclient.com](https://www.uaclient.com/)  |OneWay Automation |
+| [www.uaclient.com](https://www.uaclient.com/)  |One-Way Automation |
