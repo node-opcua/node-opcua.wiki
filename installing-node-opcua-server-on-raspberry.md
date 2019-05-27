@@ -1,6 +1,6 @@
 Installing a node-opcua server on a Raspberry PI is pretty straightforward:
 
-- Assuming you are using rasbian:
+- Assuming you are using raspbian:
 
 - make sure to have nodejs and npm command installed
   
