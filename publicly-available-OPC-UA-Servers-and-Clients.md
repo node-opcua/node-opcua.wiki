@@ -9,11 +9,11 @@
 | opc.tcp://uademo.prosysopc.com:53530 | [prosys OPC alt.](https://www.prosysopc.com/) |
 | opc.tcp://demo.ascolab.com:4841  |  ? |
 | opc.tcp://alamscada.dynu.com:4096 | opcuauser opcuauser |
-| opc.tcp://opcuaserver.com:4840| (demo discovery server | OPCUA Foundation ? |
-| opc.tcp://opcuaserver.com:48010 | demo server- Unified Automation |
+| opc.tcp://opcuaserver.com:4840| Local Discovery Server from OPC Foundation. Contact support at onewayautomation.com to enable your client connections|
+| opc.tcp://opcuaserver.com:48010 | Demo server from Unified Automation. Contact support at onewayautomation.com to enable your client connections. |
 | opc.tcp://opcua-demo.factry.io:51210 | [Factry](https://www.factry.io) - [InfluxDB metrics over OPC-UA](https://github.com/factrylabs/influx-opcua-server) |
 | opc.tcp://opc.mtconnect.org:4840 | reference implementation of MTCOnnect over OPCUA |
-| opc.tcp://opcuaserver.com:48484 | Provides current weather data for locations over the world. https://github.com/onewayautomation/aqw-opcua-server |
+| opc.tcp://opcuaserver.com:48484 | Provides current weather data for locations over the world. https://github.com/onewayautomation/aqw-opcua-server Contact support at onewayautomation.com to enable your client connections |
 | opc.tcp://milo.digitalpetri.com:62541/milo | [Eclipse Milo](https://github.com/eclipse/milo) Demo Server |
 
 # OPC UA Clients
