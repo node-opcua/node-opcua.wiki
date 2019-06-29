@@ -13,3 +13,5 @@ Awesome projects using node-opcua
 * [opcua-kafka](https://github.com/randerzander/opcua-kafka) Example of an OPCUA compliant server, and an OPCUA compliant client subscribing to the server and publishing tag readings to Kafka 0.8 by @randerzander
 
 * [Industrial-Internet-Application-Development Chapter 3](https://github.com/PacktPublishing/Industrial-Internet-Application-Development/tree/master/Chapter03/opcua) Complete example for developing a OPCUA server on a Raspberry PI with node-opcua
+
+* https://github.com/dharam0034/nodeJS-OPC-UA-deployment
