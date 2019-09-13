@@ -38,7 +38,8 @@ $ npm install
 
 - start the demo server
 ```
-$  node bin\simple_server -p 1234 
+$  node bin\
+/simple_server -p 1234 
 ```
 
 tip: if you are using ssh to connect to your rapsberry, the server process will stop and terminate if the ssh session expired or get interupted. To prevent this, use [screen](https://www.raspberrypi.org/forums/viewtopic.php?t=8099&p=101209)
