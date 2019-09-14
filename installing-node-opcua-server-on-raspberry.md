@@ -32,7 +32,12 @@ $ npm install -g node-opcua-samples
 $ simple_server -p 23456 > /dev/null &
 ```
 
+You can now access the server with your favorite OPCUA Client.
+Why not try the [opcua-commander](https://github.com/node-opcua/opcua-commander) client btw to quickly browse the server address space ?
+
+
 #### step3: start the client
+You can also access the server locally:
 ```
 $ simple_client -e opc.tcp://localhost:23456
 ```
@@ -68,6 +73,3 @@ $  node bin/simple_server -p 1234
 
 tip: if you are using ssh to connect to your RaspberryPI , the server process will stop and terminate if the ssh session expired or get interrupted. To prevent this, use [screen](https://www.raspberrypi.org/forums/viewtopic.php?t=8099&p=101209)
 
-you can now access the server with your favorite OPCUA Client:
-
-Why not try the [opcua-commander](https://github.com/node-opcua/opcua-commander) client btw to quickly browse the server address space ?
