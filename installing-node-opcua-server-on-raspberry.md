@@ -19,6 +19,31 @@ $ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 ```
 
+## Installing from NPM repository
+
+
+#### step1: Install node-opcua sample client and server  
+```
+$ npm install -g node-opcua-samples
+```
+
+#### step2: start the server
+```
+$ simple_server -p 23456 > /dev/null &
+```
+
+#### step3: start the client
+```
+$ simple_client -e opc.tcp://localhost:23456
+```
+
+
+## Installing from source
+
+Alternatively, you may decide to install node-opcua from source.
+warning: installing from source may take a long time, expecially during the typescript transpilation phase.
+
+
 - make sure ```git``` is installed
 
 ```
@@ -41,7 +66,7 @@ $ npm install
 $  node bin/simple_server -p 1234 
 ```
 
-tip: if you are using ssh to connect to your rapsberry, the server process will stop and terminate if the ssh session expired or get interupted. To prevent this, use [screen](https://www.raspberrypi.org/forums/viewtopic.php?t=8099&p=101209)
+tip: if you are using ssh to connect to your RaspberryPI , the server process will stop and terminate if the ssh session expired or get interrupted. To prevent this, use [screen](https://www.raspberrypi.org/forums/viewtopic.php?t=8099&p=101209)
 
 you can now access the server with your favorite OPCUA Client:
 
