@@ -9,7 +9,7 @@ $ node --version
 $ npm -version
 ```
 
-**Note** verify that node version is greater than 5.0.0 ( old versions of node 4.x have issue with base64 buffer)
+**Note** verify that node version is greater than 10.0.0 
  
 - if not, you can install the latest version
 
