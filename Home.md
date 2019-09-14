@@ -43,3 +43,4 @@ In this machine we interface between PLCs of the production modules, the Process
 Node-opcua is used for setting and reading variables. We use it for ordering products manually [HMI](https://github.com/ProjectMi5/HMI) or automated [CloudLinkWorker](https://github.com/ProjectMi5/CloudLinkWorker) and for controlling the machine.
 Also we developed a mock OPC UA server in order to test our clients while the real PLCs are not present, which mimics the behaviour of our production modules [NodeModule](https://github.com/ProjectMi5/NodeModule). The latter is also used by other student teams around Europe in order to develop their own real world module, compatible with our interface. Any questions post to info@projectmi5.com.
  * ...
+_please feel free to edit this page and describe your project based on node-opcua_
