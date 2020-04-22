@@ -22,4 +22,4 @@
 | url | credits |
 |-----|---------|
 | [www.uaclient.com](https://www.uaclient.com/)  |One-Way Automation |
-| [Machinbeat](https://github.com/elastic/Machinebeat)  |[Elastic](https://www.elastic.co/) |
+| [Machinebeat](https://github.com/elastic/Machinebeat)  |[Elastic](https://www.elastic.co/) |
