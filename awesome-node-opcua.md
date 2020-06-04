@@ -14,4 +14,6 @@ Awesome projects using node-opcua
 
 * [Industrial-Internet-Application-Development Chapter 3](https://github.com/PacktPublishing/Industrial-Internet-Application-Development/tree/master/Chapter03/opcua) Complete example for developing a OPCUA server on a Raspberry PI with node-opcua
 
+* [Coaty](https://www.npmjs.com/package/@coaty/connector.opcua) by Siemens AG
+
 * https://github.com/dharam0034/nodeJS-OPC-UA-deployment
