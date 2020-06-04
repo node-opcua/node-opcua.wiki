@@ -17,3 +17,8 @@ Awesome projects using node-opcua
 * [Coaty](https://www.npmjs.com/package/@coaty/connector.opcua) The lightweight open-source framework for Collaborative Internet of Things (IoT) ...  by Siemens AG (München)
 
 * https://github.com/dharam0034/nodeJS-OPC-UA-deployment
+
+
+
+### commercial 
+* https://github.com/ioBroker GmbH info@iobroker.net
