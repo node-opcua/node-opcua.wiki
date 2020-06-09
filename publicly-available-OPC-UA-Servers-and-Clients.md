@@ -17,7 +17,7 @@
 | opc.tcp://opc.mtconnect.org:4840 | reference implementation of MTCOnnect over OPCUA |
 | opc.tcp://opcuaserver.com:48484 | Provides current weather data for locations over the world. https://github.com/onewayautomation/aqw-opcua-server Contact support at onewayautomation.com to enable your client connections |
 | opc.tcp://milo.digitalpetri.com:62541/milo | [Eclipse Milo](https://github.com/eclipse/milo) Demo Server |
-
+| opc.tcp://opc.mtconnect.org:4840/ | MtConnect demo  |
 # OPC UA Clients
 
 | url | credits |
