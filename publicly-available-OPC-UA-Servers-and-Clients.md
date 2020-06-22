@@ -8,7 +8,6 @@
 | opc.tcp://mfactorengineering.com:4840   | [mFactor Engineering](http://www.mfactorengineering.com/) |
 | opc.tcp://commsvr.com:51234/UA/CAS_UA_Server |[CommServer](http://www.commsvr.com/OPC-Help/Index.aspx?topic=html/2d5937cb-8f0a-464b-8169-c21baa17a6d4.htm) |
 | opc.tcp://uademo.prosysopc.com:53530/OPCUA/SimulationServer | [prosys OPC](https://www.prosysopc.com/) |
-| opc.tcp://uademo.prosysopc.com:53530 | [prosys OPC alt.](https://www.prosysopc.com/) |
 | opc.tcp://demo.ascolab.com:4841  |  ? |
 | opc.tcp://alamscada.dynu.com:4096 | opcuauser opcuauser |
 | opc.tcp://opcuaserver.com:4840| Local Discovery Server from OPC Foundation. Contact support at onewayautomation.com to enable your client connections|
