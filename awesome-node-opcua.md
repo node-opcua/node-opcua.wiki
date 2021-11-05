@@ -21,4 +21,6 @@ Awesome projects using node-opcua
 
 
 ### commercial 
+
+* OPCUA Aggregator  - https://sterfive.com/#/product-aggregator
 * https://github.com/ioBroker GmbH info@iobroker.net
