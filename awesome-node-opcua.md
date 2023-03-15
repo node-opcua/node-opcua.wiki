@@ -20,7 +20,19 @@ Awesome projects using node-opcua
 
 
 
-### commercial 
+### commercial products
 
+* OPCUA Modeler by Sterfive - a LowCode OPCUA Modeler - https://opcua-model.doc.sterfive.com
 * OPCUA Aggregator  - https://sterfive.com/#/product-aggregator
-* https://github.com/ioBroker GmbH info@iobroker.net
+* OPCUA Toolbox by sterfive - easily replicate any existing OPCUA server for test and simulation purpose 
+
+### commercial libraries on top of node-opcua
+
+* @sterfive/opcua-webproxy : run  node-opcua client application from within your web browser
+* @sterfive/node-opcua-pubsub: a set of modules to develop high end OPCUA PUbSub client and server 
+* @sterfive/react-ui-commponents: a set of React UI components & controls for the OPCUA data structure
+* @sterfive/optimized-client: drastically improve the performance of high traffic OPUCA communication 
+
+
+
+
