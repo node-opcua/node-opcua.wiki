@@ -1,6 +1,6 @@
 Awesome projects using node-opcua
 
-* [@opcua/for-node-red)(https://github.com/sterfive/opcua-for-node-red-public) A modern Node-Red node to communicate in OPC UA. ( by Sterfive)
+* [@opcua/for-node-red](https://github.com/sterfive/opcua-for-node-red-public) A modern Node-Red node to communicate in OPC UA. ( by Sterfive)
 * [node-red-contrib-opcua](https://github.com/mikakaraila/node-red-contrib-opcua) A Node-RED node to communicate OPC UA. Uses node-opcua library. (by @mikakaraila)
 * [Nox](https://github.com/mFactor/nox) Nox is an OPC UA client, designed to drive innovation and symbiosis in IoT (by @mFactor)
 * [node-opcua-isa95](https://github.com/node-opcua/node-opcua-isa95) ISA95 extension for node-opcua server
