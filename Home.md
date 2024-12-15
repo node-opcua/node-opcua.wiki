@@ -9,12 +9,12 @@
 
 <table class="tg">
   <tr>
-    <th><a href="https://github.com/node-opcua/node-opcua/wiki/installing-node-opcua-server-on-raspberry"><img src="https://maxcdn.icons8.com/Color/PNG/96/Logos/raspberry_pi-96.png" title="RapsberryPi" width="96"></a></th>
-    <th><a href="https://github.com/node-opcua/node-opcua/wiki/installing-node-opcua-or-node-red-on-MacOS"><img src="https://maxcdn.icons8.com/iOS7/PNG/100/Operating_Systems/mac_os_filled-100.png" title="MacOS" width="96"></a></th>
-    <th class="tg-fefd"><a href=""><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/windows8_copyrighted-96.png" title="Windows10" width="96"></a></th>
-    <th class="tg-fefd"><a href=""><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/ubuntu-96.png" title="Ubuntu" width="96"></a>
+    <th><a href="https://github.com/node-opcua/node-opcua/wiki/installing-node-opcua-server-on-raspberry"><img src="https://img.icons8.com/color/48/raspberry-pi.png" title="RapsberryPi" width="96"></a></th>
+    <th><a href="https://github.com/node-opcua/node-opcua/wiki/installing-node-opcua-or-node-red-on-MacOS"><img src="https://img.icons8.com/ios/50/mac-os--v1.png" title="MacOS" width="96"></a></th>
+    <th class="tg-fefd"><a href=""><img src="https://img.icons8.com/windows/32/windows-10.png" title="Windows10" width="96"></a></th>
+    <th class="tg-fefd"><a href=""><img src="https://img.icons8.com/windows/32/ubuntu.png" title="Ubuntu" width="96"></a>
 </th>
-    <th class="tg-fefd"><a href="https://github.com/node-opcua/node-opcua/wiki/installing-node-opcua-on-your-Android-Phone-with-Termux"><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/android_os_copyrighted-96.png"" title="Android" width="96"></a>
+    <th class="tg-fefd"><a href="https://github.com/node-opcua/node-opcua/wiki/installing-node-opcua-on-your-Android-Phone-with-Termux"><img src="https://img.icons8.com/windows/32/android-os.png"" title="Android" width="96"></a>
 </th>
   </tr>
   <tr>
