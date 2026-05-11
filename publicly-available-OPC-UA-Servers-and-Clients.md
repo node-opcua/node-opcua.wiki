@@ -3,7 +3,6 @@
 | url | credits |
 |-----|---------|
 | opc.tcp://opcuademo.sterfive.com:26543 | [Sterfive - the node-opcua company](https://www.sterfive.com)|
-|opc.tcp://opcua.123mc.com:4840/| demo server from 123 mc |
 | opc.tcp://opcua.rocks:4840 | [open62541 based - opcua.rocks](https://opcua.rocks/open62541-online-test-server/)|
 | opc.tcp://mfactorengineering.com:4840   | [mFactor Engineering](http://www.mfactorengineering.com/) |
 | opc.tcp://commsvr.com:51234/UA/CAS_UA_Server |[CommServer](http://www.commsvr.com/OPC-Help/Index.aspx?topic=html/2d5937cb-8f0a-464b-8169-c21baa17a6d4.htm) |
